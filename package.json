@@ -1,0 +1,15 @@
+{
+  "name": "vga-tech-apisfx-backend",
+  "version": "2.0.0",
+  "private": true,
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "check": "node scripts/check.js"
+  },
+  "dependencies": {
+    "@vercel/blob": "^2.3.0",
+    "firebase-admin": "^13.5.0"
+  }
+}
